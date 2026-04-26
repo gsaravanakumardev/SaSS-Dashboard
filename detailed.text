@@ -1,0 +1,47 @@
+# Billflow Project Documentation
+
+## 1. Project Overview
+Billflow is a modern SaaS Billing & Revenue Management Platform built with Next.js. It provides a high-performance, aesthetically pleasing dashboard for managing subscriptions, invoices, and customer life cycles for software companies.
+
+## 2. Core Concepts
+- **MRR/ARR Tracking**: Central to the platform is the tracking of Monthly Recurring Revenue (MRR) and Annual Recurring Revenue (ARR).
+- **Subscription Lifecycle**: Managing customers through various stages: Trial, Active, Paused, and Cancelled.
+- **Revenue Intelligence**: Using data to detect churn risks and predict growth trends.
+- **Themeable UI**: A premium user interface that supports multiple color themes (Light, Dark, Orange, Emerald, Violet) with smooth transitions.
+
+## 3. Key Features
+### Dashboard & Analytics
+- **Real-time Metrics**: Visibility into MRR, Growth Rate, Active Customers, and Churn Rate.
+- **Interactive Charts**: Visualizations for Revenue Trends (MRR/ARR), New Revenue vs. Churned Revenue, and Net Customer Growth.
+- **Plan Distribution**: Breakdown of subscriptions by plan type (Basic, Pro, Enterprise).
+
+### Billing & Invoicing
+- **Automated Invoicing**: Generation and tracking of invoices for all customers.
+- **Payment Status**: Monitoring of Paid, Pending, and Failed payments with detailed invoice numbers and amounts.
+- **Smart Retries**: Logic built into the platform to handle failed payment attempts.
+
+### Customer Management
+- **Customer Profiles**: Comprehensive views of customer data including company, contact info, and plan details.
+- **Activity Timeline**: A detailed log of customer events such as plan upgrades, invoice payments, and subscription changes.
+- **Multi-Currency Support**: Support for over 135 currencies.
+
+### Theme & Aesthetics
+- **Tinted Light Mode**: A unique design philosophy where the dashboard background and surfaces are tinted with a subtle (6-10%) version of the active theme's accent color.
+- **Interactive Theme Switcher**: A sleek, animated palette toggle in the navigation bar.
+
+## 4. Technical Stack
+- **Framework**: Next.js 14+ (App Router)
+- **Language**: TypeScript
+- **Styling**: Vanilla CSS with CSS Variables for dynamic theming.
+- **Icons**: Lucide React
+- **Visualization**: Recharts
+- **Deployment**: Optimized for Vercel
+
+## 5. Directory Structure
+- `src/app`: Page routes, layouts, and global styles.
+- `src/app/(dashboard)`: Core application modules (Analytics, Customers, Invoices, Subscriptions).
+- `src/components`: Reusable UI components (Sidebar, Navbar, Cards, Charts).
+- `src/data`: Mock data generation and type definitions (`mockData.ts`).
+- `src/context`: Application-wide state management.
+- `src/hooks`: Custom React hooks for business logic.
+- `src/lib`: Common utility functions.
